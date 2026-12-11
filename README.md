@@ -149,6 +149,10 @@ Worked with:
 
 # 🚀 Featured Projects
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/30ddef1f-c094-40d6-9649-165d204fce14" width="100%" alt="SRH CinePass Preview"/>
+</p>
+
 ## 💻 1. SRH CodeVerse — Full-Stack Collaborative Coding Platform
 
 <p align="center">
@@ -210,9 +214,6 @@ A comprehensive full-stack developer platform that combines programming practice
 
 ## 🎬 2. SRH CinePass — Movie Ticket Booking Application
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/30ddef1f-c094-40d6-9649-165d204fce14" width="100%" alt="SRH CinePass Preview"/>
-</p>
 
 A full-stack movie ticket booking application designed to provide users with a smooth movie discovery and booking experience.
 
