@@ -150,7 +150,11 @@ Worked with:
 # 🚀 Featured Projects
 
 <p align="center">
-  <img src="[https://github.com/user-attachments/assets/30ddef1f-c094-40d6-9649-165d204fce14](https://github.com/SiddayyaRH5/SiddayyaRH5/blob/b48a236fb0fb9ec830edd2b2d5aa6ce296efe7a6/SRH%20Digital%20Showcase_%20Music%2C%20Movies%2C%20Care%20%26%20Code.png)" width="100%" alt="SRH CinePass Preview"/>
+  <img
+    src="./SRH%20Digital%20Showcase_%20Music,%20Movies,%20Care%20%26%20Code.png"
+    alt="SRH CodeVerse - Digital Showcase"
+    width="100%"
+  />
 </p>
 
 ## 💻 1. SRH CodeVerse — Full-Stack Collaborative Coding Platform
