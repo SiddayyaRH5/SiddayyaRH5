@@ -35,27 +35,28 @@ public class SiddayyaHiremath {
         "Full Stack Development",
         "Web Applications",
         "REST APIs",
-        "Database Development"
+        "Database Development",
+        "Software Engineering"
     };
 
     String[] currentlyLearning = {
+        "Advanced Java",
         "Spring Boot",
+        "Microservices",
         "REST APIs",
-        "Java Full Stack Development",
-        "Backend Development"
+        "React"
     };
 
     String goal =
         "Build scalable applications and grow as a professional software developer.";
-
 }
 ```
 
 🎓 Computer Science & Engineering graduate with hands-on experience in Java, web development, databases and application development.
 
-💻 Currently strengthening my skills in **Java Full Stack Development**, with a focus on **Spring Boot, REST APIs, React and MySQL**.
+💻 Focused on Java Full Stack Development, with expertise in building applications using Spring Boot, REST APIs, React and MySQL.
 
-🚀 I enjoy building practical projects that combine clean frontend interfaces with reliable backend systems.
+🚀 Passionate about developing practical software solutions, backend systems, collaborative platforms and modern web applications.
 
 🌱 Always learning, building and improving my development skills.
 
@@ -72,16 +73,16 @@ public class SiddayyaHiremath {
 ## 🌐 Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,vite" />
 </p>
 
 ## ⚙️ Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring" />
+  <img src="https://skillicons.dev/icons?i=spring,maven,docker" />
 </p>
 
-**Technologies:** JDBC • Servlets • JSP • Spring • Spring Boot • REST APIs
+**Technologies:** Core Java • JDBC • Servlets • JSP • Spring • Spring Boot • REST APIs
 
 ## 🗄️ Database
 
@@ -94,22 +95,25 @@ public class SiddayyaHiremath {
 ## 🔧 Tools & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,maven" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,maven,docker,postman,androidstudio" />
 </p>
+
+**Tools:** Git • GitHub • VS Code • Eclipse • Maven • Docker • Postman • Android Studio
 
 ---
 
 # 📚 Core Java Skills
 
-| Category              | Skills                               |
-| --------------------- | ------------------------------------ |
-| ☕ Core Java           | OOP, Classes & Objects, Methods      |
-| 📦 Collections        | List, Set, Map                       |
+| Category | Skills |
+|---|---|
+| ☕ Core Java | OOP, Classes & Objects, Methods |
+| 📦 Collections | List, Set, Map |
 | ⚠️ Exception Handling | Try-Catch, Throws, Custom Exceptions |
-| 🔤 Data Handling      | Arrays, Strings                      |
-| 🗄️ Database          | JDBC, SQL, MySQL                     |
-| 🌐 Web                | Servlets, JSP, REST APIs             |
-| 🌱 Framework          | Spring, Spring Boot                  |
+| 🔤 Data Handling | Arrays, Strings |
+| 🗄️ Database | JDBC, SQL, MySQL |
+| 🌐 Web | Servlets, JSP, REST APIs |
+| 🌱 Frameworks | Spring, Spring Boot |
+| 🔐 Security | Authentication, Authorization, BCrypt |
 
 ---
 
@@ -121,133 +125,210 @@ public class SiddayyaHiremath {
 
 **Role:** Android App Development Intern (GenAI)
 
-During my internship, I worked with:
+**Duration:** February 2026 – May 2026
 
-* Kotlin
-* Android Studio
-* Jetpack Compose
-* Android Emulator
-* Google AI Studio
-* Gemini
-* Google Cloud Console
+Worked with:
+
+- Kotlin
+- Android Studio
+- Jetpack Compose
+- Android Emulator
+- Google AI Studio
+- Gemini
+- Google Cloud Console
 
 ### Key Areas
 
-✔ Android application development
-✔ Modern UI development using Jetpack Compose
-✔ Generative AI integration
-✔ API-based application functionality
-✔ Application testing and debugging
+- Android application development.
+- Modern UI development using Jetpack Compose.
+- Generative AI integration.
+- API-based application functionality.
+- Application testing and debugging.
 
 ---
 
 # 🚀 Featured Projects
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/30ddef1f-c094-40d6-9649-165d204fce14" />
 
+## 💻 1. SRH CodeVerse — Full-Stack Collaborative Coding Platform
 
-## 🎬 SRH CinePass — Movie Ticket Booking Application
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/REPLACE_WITH_CODEVERSE_IMAGE_ID" width="100%" alt="SRH CodeVerse Platform Preview"/>
+</p>
 
-A modern movie ticket booking application designed to provide users with a smooth movie discovery and booking experience.
+A comprehensive full-stack developer platform that combines programming practice, code execution, AI-powered assistance, Git repository management and collaborative code reviews into one integrated environment.
 
-### Technologies
+### 🛠️ Technologies
 
-`React` `Vite` `Tailwind CSS` `Java` `Spring Boot` `REST API` `MySQL`
+`Java 21` `Spring Boot` `React` `Vite` `Tailwind CSS` `MySQL` `Docker` `Git` `REST APIs` `Gemini AI`
 
-### Features
+### ✨ Key Features
 
-* 🎬 Browse movies
-* 🔍 Movie search
-* 🎟️ Movie ticket booking
-* 💺 Seat selection
-* 👤 User authentication
-* 📅 Show management
-* 🛠️ Admin dashboard
-* 📱 Responsive UI
-* 🔗 REST API integration
+**💻 Coding & Execution**
+- Interactive coding environment.
+- Programming problem management.
+- Automated test case execution and validation.
+- Backend-powered code execution services.
+- Docker-based code execution infrastructure.
 
-🔗 **Project:** https://github.com/SiddayyaRH5
+**🤖 AI Developer Assistance**
+- Gemini AI Mentor integration.
+- AI-powered programming assistance.
+- Curated technical FAQ and developer guidance.
+
+**🔀 Git Collaboration & Code Review**
+- Native pull requests and merge requests.
+- Integration with live Git repositories.
+- Unified and split code diffs.
+- Inline threaded code reviews.
+- CODEOWNERS diagnostics.
+- Three-way merge conflict resolution.
+- Merge queue management.
+
+**🔐 Authentication & Security**
+- Unified authentication and session management.
+- BCrypt password hashing.
+- SHA-256 hashed opaque bearer tokens.
+- Protected backend APIs.
+
+**⚙️ Backend & Database**
+- Java 21 and Spring Boot.
+- RESTful API architecture.
+- MySQL database integration.
+- Structured backend services.
+- Automated frontend and backend testing.
+
+### 🧪 Testing & Quality
+
+- Automated backend and frontend test suites.
+- Maven-based backend testing.
+- API and integration testing.
+- Security and reliability improvements.
+
+**GitHub Repository:** [SRH CodeVerse](https://github.com/SiddayyaRH5/SRH-CodeVerse)
 
 ---
 
-## 🎵 SRH Music Player
+## 🎬 2. SRH CinePass — Movie Ticket Booking Application
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/30ddef1f-c094-40d6-9649-165d204fce14" width="100%" alt="SRH CinePass Preview"/>
+</p>
+
+A full-stack movie ticket booking application designed to provide users with a smooth movie discovery and booking experience.
+
+### 🛠️ Technologies
+
+`React` `Vite` `Tailwind CSS` `Java 21` `Spring Boot` `REST APIs` `MySQL`
+
+### ✨ Key Features
+
+- 🎬 Movie catalogue and discovery.
+- 🔍 Movie search.
+- 🎟️ Online movie ticket booking.
+- 💺 Interactive seat selection.
+- 👤 User authentication.
+- 📅 Show management.
+- 🛠️ Admin dashboard.
+- 📱 Responsive user interface.
+- 📲 Digital tickets with QR codes.
+- 🔐 Secure ticket verification.
+- 💳 Razorpay payment integration.
+- 🔄 Payment recovery and webhook handling.
+
+### ⚙️ Technical Highlights
+
+- Spring Boot backend architecture.
+- React frontend integration.
+- MySQL database hosted on Aiven.
+- TMDB movie catalogue synchronization.
+- QR-based ticket verification.
+- Production-focused security improvements.
+
+**GitHub:** [SRH Projects](https://github.com/SiddayyaRH5)
+
+---
+
+## 🎵 3. SRH Music Player
 
 A responsive web-based music player designed with a clean and interactive interface.
 
-### Technologies
+### 🛠️ Technologies
 
 `HTML5` `CSS3` `JavaScript`
 
-### Features
+### ✨ Features
 
-* ▶️ Play / Pause
-* ⏭️ Next / Previous
-* 🔊 Volume controls
-* 🎵 Song playlist
-* 📱 Responsive design
-* ✨ Interactive UI
+- ▶️ Play / Pause.
+- ⏭️ Next / Previous.
+- 🔊 Volume controls.
+- 🎵 Song playlist.
+- 📱 Responsive design.
+- ✨ Interactive UI.
 
-🌐 **Live Project:** https://srhmusicplayer.netlify.app/
+**Live Project:** [SRH Music Player](https://srhmusicplayer.netlify.app/)
 
-🔗 **GitHub:** https://github.com/SiddayyaRH5/SRHMusicPlayer
+**GitHub:** [SRH Music Player Repository](https://github.com/SiddayyaRH5/SRHMusicPlayer)
 
 ---
 
-## 🎞️ Netflix Clone Website
+## 🎞️ 4. Netflix Clone Website
 
 A Netflix-inspired responsive web application created to practice frontend development and modern UI implementation.
 
-### Technologies
+### 🛠️ Technologies
 
 `HTML5` `CSS3` `JavaScript`
 
-### Features
+### ✨ Features
 
-* 🎬 Movie sections
-* 🎥 Responsive layout
-* 🔍 Movie browsing
-* 📱 Mobile-friendly design
-* 🎨 Modern streaming-platform UI
+- 🎬 Movie sections.
+- 🎥 Responsive layout.
+- 🔍 Movie browsing.
+- 📱 Mobile-friendly design.
+- 🎨 Modern streaming-platform UI.
+
+**GitHub:** [View My GitHub Projects](https://github.com/SiddayyaRH5)
 
 ---
 
-## 🐄 Cattle Care — AI-Powered Cattle Nutrition Calculator
+## 🐄 5. Cattle Care — AI-Powered Cattle Nutrition Calculator
 
 An Android-based application designed to provide cattle nutrition recommendations using AI-powered functionality.
 
-### Technologies
+### 🛠️ Technologies
 
 `Kotlin` `Android Studio` `Jetpack Compose` `Google AI Studio` `Gemini`
 
-### Features
+### ✨ Features
 
-* 🐄 Cattle information input
-* 🥬 Nutrition calculation
-* 🤖 AI-powered recommendations
-* 📱 Android application interface
-* ⚡ Modern Jetpack Compose UI
+- 🐄 Cattle information input.
+- 🥬 Nutrition calculation.
+- 🤖 AI-powered recommendations.
+- 📱 Android application interface.
+- ⚡ Modern Jetpack Compose UI.
 
 ---
 
 # 🎯 Current Focus
 
 ```text
-Java
-  ↓
-Advanced Core Java
-  ↓
+Advanced Java
+      ↓
 JDBC + SQL
-  ↓
-Servlets + JSP
-  ↓
-Spring
-  ↓
+      ↓
+Spring Framework
+      ↓
 Spring Boot
-  ↓
-REST APIs
-  ↓
-React
-  ↓
-Java Full Stack Developer 🚀
+      ↓
+REST API Development
+      ↓
+Microservices Architecture
+      ↓
+React + Frontend Development
+      ↓
+Docker + Git
+      ↓
+Building Production-Ready Applications 🚀
 ```
 
 ---
@@ -261,12 +342,10 @@ Java Full Stack Developer 🚀
 
 ---
 
----
-
 # 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 </p>
 
 ---
@@ -274,7 +353,7 @@ Java Full Stack Developer 🚀
 # 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SiddayyaRH5&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SiddayyaRH5&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
 
 ---
@@ -308,11 +387,9 @@ Java Full Stack Developer 🚀
 ---
 
 <p align="center">
-
-### ⭐ BUILD • LEARN • CODE • REPEAT ⭐
-
+  <h3>⭐ BUILD • LEARN • CODE • REPEAT ⭐</h3>
 </p>
 
 <p align="center">
-  <i>Thanks for visiting my profile! 🚀</i>
+  <i>Thanks for visiting my profile! Keep building and keep growing. 🚀</i>
 </p>
