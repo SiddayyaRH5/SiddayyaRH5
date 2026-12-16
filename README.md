@@ -1,15 +1,10 @@
-<!--
-  GitHub Profile README
-  Repository: SiddayyaRH5/SiddayyaRH5
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=190&section=header&text=Siddayya%20Hiremath&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20Backend%20%26%20AI%20Enthusiast&descAlignY=60&descSize=16" width="100%" alt="Profile banner"/>
+# Siddayya Hiremath
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+reliable+backend+systems;Java+%7C+Spring+Boot+%7C+React;Turning+ideas+into+working+products;Always+learning%2C+building+and+improving" alt="Typing introduction"/>
-</a>
+### Java Full Stack Developer · Backend Engineer · AI Enthusiast
+
+Building reliable backend systems and useful full-stack applications with Java, Spring Boot and React.
 
 <p>
   <a href="https://github.com/SiddayyaRH5"><img src="https://img.shields.io/badge/GitHub-SiddayyaRH5-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
@@ -18,7 +13,6 @@
 </p>
 
 </div>
-
 ---
 
 ## 👋 About Me
@@ -225,6 +219,6 @@ A Chrome extension that helps summarise web content.
 
 **“Build with curiosity. Improve with consistency. Ship with confidence.”**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:1D4ED8,100:0F172A&height=100&section=footer" width="100%" alt="Footer banner"/>
+<p><strong>Thanks for visiting my profile! Let's build something meaningful.</strong></p>
 
 </div>
