@@ -1,19 +1,18 @@
 <div align="center">
 
-# Siddayya Hiremath
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1D4ED8,100:0891B2&height=180&section=header&text=Siddayya%20Hiremath&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20Backend%20%26%20AI&descAlignY=60&descSize=17" width="100%" alt="Animated blue profile header"/>
 
-### Java Full Stack Developer · Backend Engineer · AI Enthusiast
-
-Building reliable backend systems and useful full-stack applications with Java, Spring Boot and React.
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=55&lines=Java+%7C+Spring+Boot+%7C+React;Building+Full-Stack+Applications;Designing+APIs+and+Backend+Systems;Turning+Ideas+Into+Working+Products" alt="Animated developer tagline"/>
+</a>
 
 <p>
-  <a href="https://github.com/SiddayyaRH5"><img src="https://img.shields.io/badge/GitHub-SiddayyaRH5-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-  <a href="https://github.com/SiddayyaRH5?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Projects-2563EB?style=for-the-badge&logo=github" alt="Projects"/></a>
-  <a href="https://siddayyaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=vercel" alt="Portfolio"/></a>
+<a href="https://github.com/SiddayyaRH5"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://github.com/SiddayyaRH5?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-2563EB?style=for-the-badge&logo=github" alt="Projects"/></a>
+<a href="https://siddayyaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=vercel" alt="Portfolio"/></a>
 </p>
 
 </div>
----
 
 ## 👋 About Me
 
@@ -62,6 +61,8 @@ I'm **Siddayya Rudrayya Hiremath**, a Computer Science and Engineering graduate-
 
 ### 🎬 [SRH CinePass](https://github.com/SiddayyaRH5/SRH-Cinepass)
 
+<a href="https://srh-cinepass.vercel.app/"><img src="https://img.shields.io/badge/▶%20LIVE%20DEMO-Visit%20CinePass-0F766E?style=for-the-badge" alt="Live CinePass demo"/></a>
+
 A full-stack movie ticket booking platform.
 
 - Java 21 and Spring Boot backend
@@ -79,6 +80,8 @@ A full-stack movie ticket booking platform.
 <td width="50%" valign="top">
 
 ### 💻 [SRH CodeVerse](https://github.com/SiddayyaRH5/SRH-CodeVerse)
+
+<a href="https://srh-codeverse.vercel.app/"><img src="https://img.shields.io/badge/▶%20LIVE%20DEMO-Visit%20CodeVerse-2563EB?style=for-the-badge" alt="Live CodeVerse demo"/></a>
 
 A coding and developer learning platform.
 
@@ -130,6 +133,8 @@ An AI-assisted cattle care and nutrition application.
 <td width="50%" valign="top">
 
 ### 📈 [Sweety Blood Glucose Tracker](https://github.com/SiddayyaRH5/Sweety-Blood-Glucose-Tracker)
+
+<a href="https://sweety-blood-glucose-tracker-liart.vercel.app/"><img src="https://img.shields.io/badge/▶%20LIVE%20DEMO-Visit%20Tracker-0F766E?style=for-the-badge" alt="Live tracker demo"/></a>
 
 A full-stack tracking application with data visualisation.
 
@@ -193,6 +198,10 @@ A Chrome extension that helps summarise web content.
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SiddayyaRH5&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=SiddayyaRH5&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
+
 </div>
 
 ---
@@ -220,5 +229,7 @@ A Chrome extension that helps summarise web content.
 **“Build with curiosity. Improve with consistency. Ship with confidence.”**
 
 <p><strong>Thanks for visiting my profile! Let's build something meaningful.</strong></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:1D4ED8,100:111827&height=110&section=footer" width="100%" alt="Blue footer banner"/>
 
 </div>
