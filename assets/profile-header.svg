@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">Siddayya Hiremath — Java Full Stack Developer</title>
+  <desc id="desc">Animated blue and cyan gradient banner with developer title.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+      <animate attributeName="x1" values="0;1;0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="1;0;1" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="250" rx="24" fill="url(#bg)"/>
+  <circle cx="1040" cy="20" r="250" fill="url(#glow)"/>
+  <circle cx="120" cy="245" r="220" fill="url(#glow)"/>
+  <g fill="none" stroke="#bae6fd" stroke-opacity=".22">
+    <path d="M0 190 Q250 70 500 190 T1000 150 T1400 180" stroke-width="2">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 190 Q250 70 500 190 T1000 150 T1400 180;M0 170 Q250 220 500 150 T1000 190 T1400 150;M0 190 Q250 70 500 190 T1000 150 T1400 180"/>
+    </path>
+  </g>
+  <text x="600" y="105" text-anchor="middle" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700">SIDDAYYA HIREMATH</text>
+  <text x="600" y="153" text-anchor="middle" fill="#cffafe" font-family="Segoe UI,Arial,sans-serif" font-size="23" letter-spacing="2">JAVA FULL STACK DEVELOPER</text>
+  <text x="600" y="190" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI,Arial,sans-serif" font-size="17">Spring Boot  •  React  •  Backend  •  AI</text>
+</svg>
