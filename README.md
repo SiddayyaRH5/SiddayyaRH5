@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1D4ED8,100:0891B2&height=180&section=header&text=Siddayya%20Hiremath&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20Backend%20%26%20AI&descAlignY=60&descSize=17" width="100%" alt="Animated blue profile header"/>
+<img src="https://raw.githubusercontent.com/SiddayyaRH5/SiddayyaRH5/main/assets/profile-header.svg" width="100%" alt="Animated profile banner"/>
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=55&lines=Java+%7C+Spring+Boot+%7C+React;Building+Full-Stack+Applications;Designing+APIs+and+Backend+Systems;Turning+Ideas+Into+Working+Products" alt="Animated developer tagline"/>
-</a>
+<img src="https://raw.githubusercontent.com/SiddayyaRH5/SiddayyaRH5/main/assets/profile-tagline.svg" width="100%" alt="Animated developer tagline"/>
 
 <p>
 <a href="https://github.com/SiddayyaRH5"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
@@ -13,6 +11,8 @@
 </p>
 
 </div>
+
+---
 
 ## 👋 About Me
 
