@@ -392,17 +392,8 @@ A website for presenting my profile, technical skills and development work.
 
 ---
 
-## 📈 GitHub Statistics
+<img width="1012" height="341" alt="image" src="https://github.com/user-attachments/assets/e093183f-e8c6-4740-8475-464e74aa069a" />
 
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SiddayyaRH5&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SiddayyaRH5&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SiddayyaRH5&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
 
 ---
 
