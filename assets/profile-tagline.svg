@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="58" viewBox="0 0 850 58" role="img" aria-labelledby="title">
+  <title id="title">Java Spring Boot React — building full-stack applications</title>
+  <rect width="850" height="58" rx="12" fill="#0b1220"/>
+  <text x="425" y="37" text-anchor="middle" font-family="Consolas,Monaco,monospace" font-size="22" font-weight="600" fill="#67e8f9">
+    <tspan>Building reliable software</tspan>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.42;0.48;0.92;1" dur="8s" repeatCount="indefinite"/>
+  </text>
+  <text x="425" y="37" text-anchor="middle" font-family="Consolas,Monaco,monospace" font-size="22" font-weight="600" fill="#93c5fd" opacity="0">
+    <tspan>Java  •  Spring Boot  •  React</tspan>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.42;0.48;0.92;1" dur="8s" repeatCount="indefinite"/>
+  </text>
+</svg>
